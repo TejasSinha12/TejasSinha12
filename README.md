@@ -23,7 +23,7 @@
 ```yaml
 name        : Tejas Sinha
 role        : Developer | AI & Software Enthusiast
-education   : AI & ML,
+education   : AI & ML
 focus       : Java · AI · Web Development
 status      : Open to work & collaborations
 interests   : Autonomous AI Systems · Full Stack
@@ -35,14 +35,34 @@ interests   : Autonomous AI Systems · Full Stack
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>⚡ <a href="https://github.com/TejasSinha12/vitalsfix">vitalsfix</a></h3>
+      Make any website fast, and prove it. Your AI agent (Claude Code, Cursor, Codex) measures the page with Lighthouse, fixes what's slow, and keeps only the fixes the scores prove.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white"/>
+      <img src="https://img.shields.io/badge/AI-Agents-6E9FFF?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/TejasSinha12/Astraeus">Astraeus</a></h3>
-      Modular cognitive architecture framework exploring autonomous reasoning, adaptive memory systems and recursive self-improvement.
+      Multi-agent AI framework: agents plan, write and review code together, with memory, a replay timeline and a web dashboard.
       <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54"/>
       <img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white"/>
       <img src="https://img.shields.io/badge/AI-Agents-6E9FFF?style=flat-square"/>
     </td>
     <td width="50%" valign="top">
+      <h3>🔍 <a href="https://github.com/TejasSinha12/ByteSpectre">ByteSpectre</a></h3>
+      Inspects Java JARs, mods and plugins: bytecode analysis, decompiling and a risk score for suspicious behaviour.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white"/>
+      <img src="https://img.shields.io/badge/React-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB"/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>🔔 <a href="https://github.com/TejasSinha12/Real-Time-Notification-System">Real-Time Notification System</a></h3>
       Notification backend built with Spring Boot, with WebSocket delivery, retry mechanisms and event-driven processing.
       <br/><br/>
