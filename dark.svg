@@ -48,23 +48,24 @@
 <text x="600" y="202" class="acc">&gt; Name</text>
 <text x="750" y="202" class="fg">Tejas Sinha</text>
 <text x="600" y="226" class="acc">&gt; Role</text>
-<text x="750" y="226" class="fg">Developer | AI &amp; Software</text>
+<text x="750" y="226" class="fg">Developer | AI dev tools</text>
 <text x="600" y="250" class="acc">&gt; Education</text>
-<text x="750" y="250" class="fg">AI &amp; ML,</text>
+<text x="750" y="250" class="fg">AI &amp; ML</text>
 <text x="600" y="274" class="acc">&gt; Stack</text>
-<text x="750" y="274" class="fg">Java, TypeScript, Python</text>
-<text x="750" y="298" class="fg">Spring Boot, React, Node.js</text>
+<text x="750" y="274" class="fg">TypeScript, Java, Python</text>
+<text x="750" y="298" class="fg">Node.js, Spring Boot, React</text>
 <text x="600" y="322" class="acc">&gt; Focus</text>
-<text x="750" y="322" class="fg">Autonomous AI systems</text>
-<text x="600" y="346" class="acc">&gt; Interests</text>
-<text x="750" y="346" class="fg">AI, Backend, Full Stack</text>
-<text x="600" y="386" class="acc">&gt; Projects</text>
-<text x="614" y="410" class="acc">&#8226; Astraeus</text>
-<text x="790" y="410" class="fg">Modular cognitive architecture</text>
-<text x="614" y="434" class="acc">&#8226; Notification Sys</text>
-<text x="790" y="434" class="fg">Spring Boot + WebSockets</text>
-<text x="600" y="474" class="acc">&gt; Links</text>
-<text x="614" y="498" class="acc">&#8226; GitHub</text>
-<text x="790" y="498" class="fg">github.com/TejasSinha12</text>
+<text x="750" y="322" class="fg">Tools that prove their work</text>
+<text x="600" y="362" class="acc">&gt; Projects</text>
+<text x="614" y="386" class="acc">&#8226; vitalsfix</text>
+<text x="790" y="386" class="fg">Make websites fast, and prove it</text>
+<text x="614" y="410" class="acc">&#8226; regressly</text>
+<text x="790" y="410" class="fg">Regression tests for prompts</text>
+<text x="614" y="434" class="acc">&#8226; Astraeus</text>
+<text x="790" y="434" class="fg">Multi-agent coding framework</text>
+<text x="614" y="458" class="acc">&#8226; ByteSpectre</text>
+<text x="790" y="458" class="fg">JAR, mod &amp; plugin inspector</text>
+<text x="600" y="498" class="acc">&gt; GitHub</text>
+<text x="750" y="498" class="fg">github.com/TejasSinha12</text>
 <text x="600" y="536" class="fg"><tspan class="acc">tejas@developer</tspan><tspan class="dim">:~# </tspan><tspan class="cursor">&#9608;</tspan></text>
 </svg>
