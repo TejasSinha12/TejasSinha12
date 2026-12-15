@@ -23,7 +23,6 @@ name      : Tejas Sinha
 education : AI & ML
 building  : open-source tools that let AI coding agents (Claude Code, Cursor, Codex) prove their work
 languages : TypeScript · Java · Python
-also      : Minecraft server tooling: anti-cheat, plugins, an automatic PvP video editor
 status    : open to work & collaborations
 ```
 
@@ -85,19 +84,14 @@ npx github:TejasSinha12/regressly init && npx github:TejasSinha12/regressly test
     </td>
     <td width="50%" valign="top">
       <h4>🔍 <a href="https://github.com/TejasSinha12/ByteSpectre">ByteSpectre</a></h4>
-      Inspects Java JARs, Minecraft mods and plugins: ASM bytecode analysis, CFR decompiling, and a risk score
+      Inspects Java JARs, mods and plugins: ASM bytecode analysis, CFR decompiling, and a risk score
       for suspicious behaviour. Spring Boot + React.
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h4>🔔 <a href="https://github.com/TejasSinha12/Real-Time-Notification-System">Real-Time Notification System</a></h4>
       Spring Boot backend with WebSocket delivery, an async queue, retries and rate limiting.
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎮 Minecraft server tooling <sub>(private)</sub></h4>
-      Built for the DG Network Minecraft server: anti-cheat, Paper plugins and minigames, and DG Clips, which
-      records PvP fights and edits them into YouTube Shorts automatically.
     </td>
   </tr>
 </table>
